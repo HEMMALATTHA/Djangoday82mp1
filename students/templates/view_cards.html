@@ -1,0 +1,11 @@
+<h2>All Student ID Cards</h2>
+{% for student in students %}
+  <div style="border:1px solid #ccc; padding:10px; margin:10px; display:inline-block;">
+    <img src="{{ student.photo.url }}" width="120" height="120" alt="Photo"><br>
+    <strong>Name:</strong> {{ student.name }}<br>
+    <strong>Class:</strong> {{ student.student_class }}<br>
+    <strong>Section:</strong> {{ student.section }}<br>
+    <strong>ID No:</strong> {{ student.id_number }}
+  </div>
+{% endfor %}
+<a href="{% url 'add_student' %}">Add Another</a>
